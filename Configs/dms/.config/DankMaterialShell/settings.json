@@ -891,13 +891,31 @@
           "enabled": true
         },
         {
-          "id": "cpuUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "showSwap": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used",
+                "swap"
+              ]
+            }
+          ]
         },
         {
           "id": "separator",
@@ -1103,13 +1121,31 @@
           "enabled": true
         },
         {
-          "id": "cpuUsage",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "showSwap": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used",
+                "swap"
+              ]
+            }
+          ]
         },
         {
           "id": "separator",
@@ -1543,7 +1579,7 @@
     }
   },
   "frameEnabled": true,
-  "configVersion": 48,
+  "configVersion": 49,
   "notificationDndWhileScreenSharing": false,
   "motionDuration": 0,
   "controlCenterColumns": 8

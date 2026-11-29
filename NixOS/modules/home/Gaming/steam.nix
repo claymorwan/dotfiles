@@ -31,6 +31,7 @@ let
     wrappers = defaultWrappers;
     env = {
       PROTON_ENABLE_WAYLAND = 1;
+      PROTON_DISCORD_BRIDGE = 1;
       SCB_AUTO_RES = 1;
     };
   };
@@ -70,6 +71,10 @@ in
       defaultCompatTool = inputs.proton-cachyos.packages.${pkgs.stdenv.hostPlatform.system}.default;
     
       apps = {
+
+        "700330" = recursiveUpdate (winGameOptions "SCP: Secret Laboratory") {
+          args = [ "-force-vulkan" ];
+        };
 
         "4002270" = gameOptions "FrontWars";
 
