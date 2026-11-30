@@ -20,7 +20,7 @@
       equicord.enable = true;
       branches = [
         "canary"
-        "development"
+        # "development"
       ];
 
       commandLineArgs = [
@@ -170,7 +170,6 @@
         webKeybinds.enable = true;
         webScreenShareFixes.enable = true;
         whoReacted.enable = true;
-        youtubeAdblock.enable = true;
       };
     };
   };

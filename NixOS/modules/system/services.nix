@@ -1,4 +1,4 @@
-{ inputs, config, ... }:
+{ inputs, lib, host, ... }:
 
 {
   imports = [
@@ -26,7 +26,7 @@
     # };
 
     qbittorrent = {
-      enable = true;
+      enable = host == "nixos";
       extraArgs = [ "--confirm-legal-notice" ];
       serverConfig = {
         LegalNotice.Accepted = true;
