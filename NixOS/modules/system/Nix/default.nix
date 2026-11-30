@@ -79,7 +79,8 @@ in
     nurl
     update-nix-fetchgit
     nixpkgs-review
-    inputs.nix-output-monitor.packages.${system}.default
+    nix-output-monitor
+    # inputs.nix-output-monitor.packages.${system}.default
     # inputs.nix-options-doc.packages.${system}.default
     expect
     nix-update

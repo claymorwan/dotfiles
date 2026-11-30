@@ -28,15 +28,15 @@
     
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     
-    nix-output-monitor = {
-      url = "github:maralorn/nix-output-monitor";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # nix-output-monitor = {
+    #   url = "github:maralorn/nix-output-monitor";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     
-    nix-options-doc = {
-      url = "github:Thunderbottom/nix-options-doc";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # nix-options-doc = {
+    #   url = "github:Thunderbottom/nix-options-doc";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     
     archix = {
       url = "github:SamLukeYes/archix";
@@ -197,7 +197,7 @@
       flake = false;
     };
 
-    veshell.url = "github:free-explorers/veshell/v0.2.8";
+    veshell.url = "github:free-explorers/veshell/latest-release";
 
     # Source codes inputs    
     millennium-material-theme-src = {
