@@ -78,7 +78,9 @@ in
 
         "4002270" = gameOptions "FrontWars";
 
-        "1500880" = winGameOptions "Sumo Cars";
+        "1500880" = recursiveUpdate (winGameOptions "Sumo Cars") {
+          env.PROTON_ENABLE_WAYLAND = null;
+        };
 
         "3689210" = winGameOptions "HYPERFIST";
        
