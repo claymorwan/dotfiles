@@ -179,7 +179,7 @@ in
       {
         matches =[{ app-id = "^controlos$"; }];
         open-maximized-to-edges = true;
-        opacity = 1;
+        opacity = 1.0;
         background-effect = {
 	      	blur = false;
 	      };
