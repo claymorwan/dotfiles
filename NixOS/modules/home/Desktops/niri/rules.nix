@@ -176,6 +176,15 @@ in
         open-maximized = true;
       }
 
+      {
+        matches =[{ app-id = "^controlos$"; }];
+        open-maximized-to-edges = true;
+        opacity = 1;
+        background-effect = {
+	      	blur = false;
+	      };
+      }
+
       # Game specific rules;
       {
         matches = [{
