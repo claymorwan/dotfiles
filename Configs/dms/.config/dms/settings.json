@@ -1560,12 +1560,20 @@
       "enabled": true,
       "config": {
         "displayPreferences": [
-          "all"
+          {
+            "name": "DP-1",
+            "model": "PLX2283H"
+          },
+          {
+            "name": "eDP-1",
+            "model": "0x07F1"
+          }
         ],
         "backgroundOpacity": 100,
         "imagePath": "/home/claymorwan/Downloads/claret-zzz-roxy-zzz.gif",
         "fillMode": "PreserveAspectFit",
-        "enableBorder": false
+        "enableBorder": false,
+        "syncPositionAcrossScreens": true
       }
     }
   ],
