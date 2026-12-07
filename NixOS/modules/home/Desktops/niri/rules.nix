@@ -150,7 +150,7 @@ in
       }
       {
         matches = [{
-          app-id = "discord|equibop|vesktop";
+          app-id = ".*discord.*|equibop|vesktop";
           title = "Discord Popout";
         }];
         open-floating = true;
@@ -165,7 +165,7 @@ in
 
       {
         matches = [
-          { app-id = "discord|equibop|vesktop|whatsapp|BeeperTexts|fluxer_(app|desktop)|stoat-desktop"; }
+          { app-id = ".*discord.*|equibop|vesktop|whatsapp|BeeperTexts|fluxer_(app|desktop)|stoat-desktop"; }
           {
             app-id = "electron";
             title = ".*Discord.*";
