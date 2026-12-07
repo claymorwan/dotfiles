@@ -40,7 +40,8 @@
         };
       };
     };
-    
+
+    # jupyter.enable = true;
     libinput.enable = true;
     power-profiles-daemon.enable = true;
     omnisearch.enable = true;

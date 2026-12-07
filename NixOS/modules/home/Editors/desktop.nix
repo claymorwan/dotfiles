@@ -3,7 +3,7 @@
 {
   imports = [
     ./jetbrains.nix
-    # ./zed.nix
+    ./zed.nix
   ];
 
   programs.godot = {
@@ -20,7 +20,7 @@
     distrobox
     boxbuddy
     unityhub
-    gitte
+    # spyder
     # inputs.nurpkgs.packages.${pkgs.stdenv.hostPlatform.system}.utmt-cli
   ];
 }
