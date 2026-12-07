@@ -10,6 +10,7 @@ in
   nixpkgs.overlays = [
     inputs.millennium.overlays.default
     # inputs.waywallen.overlays.default
+    inputs.niri.overlays.niri
 
     (final: prev: {
       local-utils = pkgs.callPackage "${self}/pkgs/utils.nix" { };

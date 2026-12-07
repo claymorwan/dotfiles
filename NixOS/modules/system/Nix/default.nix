@@ -24,6 +24,7 @@ in
         "https://nurpkgs-claymorwan.cachix.org"
         "https://nix-cache.duxlabs.dev"
         "https://veshell.cachix.org"
+        "https://niri-epireyn.cachix.org"
       ];
       
       extra-trusted-public-keys = [
@@ -35,6 +36,7 @@ in
         "nurpkgs-claymorwan.cachix.org-1:kgQdj1q9CuJvKpz0nI1OttuqmfAQE6YmWD25PMLIwp0="
         "dux-1:lrBykuzHKu9F6WsCbK83C9/uOrfqUY1kflRZtrUcMF0="
         "veshell.cachix.org-1:C8J71PCJ1Fx4+4shICPNsSOnGgijVEHZCTrWhbYyjOI"
+        "niri-epireyn.cachix.org-1:tlVyFN7CtsDT+ZcLPS+ekFWeT1X6X4OqvWqbBMyIzFA="
       ];
 
       auto-optimise-store = true;

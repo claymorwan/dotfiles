@@ -30,7 +30,7 @@ let
     # compatTool = "GE-Proton";
     wrappers = defaultWrappers;
     env = {
-      PROTON_ENABLE_WAYLAND = 1;
+      # PROTON_ENABLE_WAYLAND = 1;
       PROTON_DISCORD_BRIDGE = 1;
       SCB_AUTO_RES = 1;
     };
@@ -72,9 +72,11 @@ in
     
       apps = {
 
-        "700330" = recursiveUpdate (winGameOptions "SCP: Secret Laboratory") {
-          args = [ "-force-vulkan" ];
-        };
+        "431240" = winGameOptions "Golf With Your Friends";
+
+        "3910680" = winGameOptions "INARI: TheSeven Daughters";
+
+        "700330" = winGameOptions "SCP: Secret Laboratory";
 
         "4002270" = gameOptions "FrontWars";
 

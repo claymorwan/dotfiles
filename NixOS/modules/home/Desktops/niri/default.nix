@@ -19,9 +19,9 @@
     ./rules.nix
   ];
 
-  # home.packages = with pkgs; [
-  #   inputs.nsticky.packages.${pkgs.stdenv.hostPlatform.system}.nsticky
-  # ];
+  home.packages = with pkgs; [
+    gnome-control-center
+  ];
 
   programs = {
     niri = {

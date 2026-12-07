@@ -19,6 +19,6 @@ in
     terminal = mkStrVar "ghostty";
     browser = mkStrVar "zen-beta";
 
-    discord = mkStrVar (discordExeName config.programs.nixcord.discord.branches);
+    discord = mkStrVar "discord-phoenix"; # mkStrVar (discordExeName config.programs.nixcord.discord.branches);
   };
 }

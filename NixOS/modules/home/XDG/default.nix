@@ -17,7 +17,7 @@
       readOnly = true;
 
       entries = [
-        "${config.programs.nixcord.finalPackage.discord}/share/applications/discord-${lib.findFirst (x: builtins.isString x) "" config.programs.nixcord.discord.branches}.desktop"
+        # "${config.programs.nixcord.finalPackage.discord}/share/applications/discord-${lib.findFirst (x: builtins.isString x) "" config.programs.nixcord.discord.branches}.desktop"
       ]
       ++ lib.optionals (host == "nixos") [
         "${pkgs.gpu-screen-recorder-ui}/share/applications/gpu-screen-recorder.desktop"

@@ -12,6 +12,7 @@
         nspr
         libxdamage
         libvlc
+        icu
       ]));
 
       buildFHSEnv = args: pkgs.buildFHSEnv (args // {

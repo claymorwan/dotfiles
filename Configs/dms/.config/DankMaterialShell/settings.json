@@ -958,7 +958,8 @@
       "widgetPadding": 8,
       "shadowIntensity": 0,
       "followInterfaceStyle": false,
-      "widgetFollowInterfaceStyle": true
+      "widgetFollowInterfaceStyle": true,
+      "attachToScreenEdge": false
     },
     {
       "id": "bar1768214186318",
@@ -1026,7 +1027,7 @@
       "spacing": 0,
       "innerPadding": 10,
       "bottomGap": 0,
-      "transparency": 1,
+      "transparency": 0.9,
       "widgetTransparency": 0,
       "squareCorners": false,
       "noBackground": false,
@@ -1059,7 +1060,8 @@
       "shadowCustomColor": "#000000",
       "widgetPadding": 8,
       "followInterfaceStyle": false,
-      "widgetFollowInterfaceStyle": true
+      "widgetFollowInterfaceStyle": true,
+      "attachToScreenEdge": false
     },
     {
       "id": "dot1795020098367",
@@ -1550,6 +1552,21 @@
         "clickThrough": false
       },
       "group": "dwg_1769526213643_u8gd7uarl"
+    },
+    {
+      "id": "dw_1796552619961_ljbpfvjeb",
+      "widgetType": "mediaFrame",
+      "name": "Media Frame",
+      "enabled": true,
+      "config": {
+        "displayPreferences": [
+          "all"
+        ],
+        "backgroundOpacity": 100,
+        "imagePath": "/home/claymorwan/Downloads/claret-zzz-roxy-zzz.gif",
+        "fillMode": "PreserveAspectFit",
+        "enableBorder": false
+      }
     }
   ],
   "desktopWidgetGroups": [
@@ -1582,5 +1599,11 @@
   "configVersion": 49,
   "notificationDndWhileScreenSharing": false,
   "motionDuration": 0,
-  "controlCenterColumns": 8
+  "controlCenterColumns": 8,
+  "frameMode": "connected",
+  "frameScreenPreferences": [
+    "all"
+  ],
+  "frameLauncherArcExtender": false,
+  "displayNameMode": "model"
 }

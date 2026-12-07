@@ -13,6 +13,7 @@ in
     # inputs.nurpkgs.nixosModules.pvpn
     inputs.nur.repos.claymorwan.nixosModules.pvpn
     inputs.veshell.nixosModules.default
+    # inputs.niri.nixosModules.niri
     ./flatpak.nix
   ];
 
@@ -30,7 +31,7 @@ in
 
     niri = {
       enable = true;
-      package = pkgs.niri;
+      package = pkgs.niri-unstable;
     };
 
     gnupg.agent = {
