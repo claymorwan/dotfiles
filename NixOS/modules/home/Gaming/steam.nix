@@ -72,6 +72,8 @@ in
     
       apps = {
 
+        "4150720" = winGameOptions "Drunken Goddess Reflux";
+
         "431240" = winGameOptions "Golf With Your Friends";
 
         "3910680" = winGameOptions "INARI: TheSeven Daughters";
@@ -80,9 +82,7 @@ in
 
         "4002270" = gameOptions "FrontWars";
 
-        "1500880" = recursiveUpdate (winGameOptions "Sumo Cars") {
-          env.PROTON_ENABLE_WAYLAND = null;
-        };
+        "1500880" = winGameOptions "Sumo Cars";
 
         "3689210" = winGameOptions "HYPERFIST";
        

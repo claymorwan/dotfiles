@@ -20,6 +20,7 @@ in
     (mkIf dms-plugins.displayManager.enable ddcutil)
     (mkIf dms-plugins.discordVoice.enable python3)
     (mkIf dms-plugins.timer.enable libnotify)
+    (mkIf dms-plugins.dankBitwarden.enable rbw)
   ]
   ++ (if dms-plugins.usbManager.enable then (with pkgs; [
       udisks
@@ -91,6 +92,7 @@ in
 
     dank-material-shell = {
       plugins = {
+        dankBitwarden.enable = true;
         # linuxWallpaperEngine.enable = true;
         webSearch.enable = true;
         calculator.enable = true;
