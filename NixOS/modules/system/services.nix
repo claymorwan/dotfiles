@@ -1,4 +1,4 @@
-{ inputs, lib, host, ... }:
+{ inputs, lib, pkgs, host, ... }:
 
 {
   imports = [
@@ -41,7 +41,19 @@
       };
     };
 
-    # jupyter.enable = true;
+    jupyterhub = {
+      enable = true;
+      jupyterlabEnv = pkgs.python3.withPackages (p: with p; [
+        jupyterhub
+        jupyterlab
+        numpy
+      ]);
+  
+      extraConfig = ''
+        c.Authenticator.allowed_users = { "claymorwan" }
+      '';
+    };
+
     libinput.enable = true;
     power-profiles-daemon.enable = true;
     omnisearch.enable = true;
