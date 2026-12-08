@@ -363,11 +363,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796560756,
-        "narHash": "sha256-dr5WyXG9uW/M2/izEiuiFH/B3iGw7g7L/7bBNX3UmvQ=",
+        "lastModified": 1796672899,
+        "narHash": "sha256-x8bmzV7inFZDsw1CHuP0STE0CCcDSWeLVfgHwNhntvY=",
         "ref": "refs/heads/main",
-        "rev": "309fa108cc19cba6c6ae33e55c8acf18ee2e573e",
-        "revCount": 1,
+        "rev": "7b40d824b069d5d559998fe28effaf29991f64ed",
+        "revCount": 3,
         "type": "git",
         "url": "https://codeberg.org/claymorwan/discord-phoenix-flake"
       },
