@@ -39,27 +39,27 @@ in
       enableSSHSupport = true;
     };
 
-    appimage = {
-      enable = true;
-      # binfmt = true;
-    };
-
-    kdeconnect = {
-      enable = true;
-      # package = pkgs.valent;
-    };
-
     pvpn = {
       enable = true;
       users = [ username ];
     };
 
+    vlc = {
+      enable = true;
+      plugins = with pkgs; [
+        vlc-bittorrent
+      ];
+    };
+
+    appimage.enable = true;
+    kdeconnect.enable = true;
     veshell.enable = true;
     gpu-screen-recorder.enable = true;
     # droidcam.enable = true;
   };
   
   environment.systemPackages = with pkgs; [
+    pinentry-gnome3
     gnome-firmware
     droidcam
     ffmpeg-full
@@ -83,18 +83,10 @@ in
     mesa-demos
     libva-utils
     gdb
-    nuget-to-json
 
-    gnumake
-    gcc
-    python3
-    uv
+    (python3.withPackages (p: with p; [
+    ]))
     lua
-    go
-    dotnetCorePackages.dotnet_10.sdk
-
-    vlc
-    mpv
   ]
   ++ gstPackages
   ; 
