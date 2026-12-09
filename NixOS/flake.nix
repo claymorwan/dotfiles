@@ -95,7 +95,7 @@
     };
     
     discord-phoenix = {
-      url = "git+https://codeberg.org/claymorwan/discord-phoenix-flake?rev=7b40d824b069d5d559998fe28effaf29991f64ed";
+      url = "git+https://codeberg.org/claymorwan/discord-phoenix-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
