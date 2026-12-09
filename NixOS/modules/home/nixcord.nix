@@ -25,7 +25,7 @@
 
       phoenix = {
         enable = true;
-        sunbird.enable = true;
+        # sunbird.enable = true;
       };
 
       commandLineArgs = [
