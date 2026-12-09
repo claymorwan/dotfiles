@@ -94,11 +94,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    discord-phoenix = {
-      url = "git+https://codeberg.org/claymorwan/discord-phoenix-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     devenvcp = {
       url = "git+https://codeberg.org/claymorwan/devenvcp";
       inputs.nixpkgs.follows = "nixpkgs";

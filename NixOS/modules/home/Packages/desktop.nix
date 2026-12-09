@@ -46,7 +46,7 @@ in
     inputs.lncur.packages.${system}.default
 
     # GUI
-    inputs.discord-phoenix.packages.${system}.default
+    # inputs.discord-phoenix.packages.${system}.default
     # citrix-workspace
     rustdesk-flutter
     remmina

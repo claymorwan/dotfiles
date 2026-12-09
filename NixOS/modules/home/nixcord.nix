@@ -15,13 +15,18 @@
   programs.nixcord = {
     enable = true;
     discord = {
-      # enable = false;
+      enable = false;
       vencord.enable = false;
-      equicord.enable = true;
-      branches = [
-        "canary"
-        # "development"
-      ];
+      equicord.enable = false;
+      # branches = [
+      #   "canary"
+      #   # "development"
+      # ];
+
+      phoenix = {
+        enable = true;
+        sunbird.enable = true;
+      };
 
       commandLineArgs = [
         "--start-minimized"
