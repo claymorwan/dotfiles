@@ -61,11 +61,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    millennium = {
-      url = "github:SteamClientHomebrew/Millennium/next?dir=packages/nix";
-    # inputs.nixpkgs.follows = "nixpkgs";
-    };
-    
     scopebuddy = {
       url = "github:HikariKnight/ScopeBuddy";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -1008,7 +1008,8 @@
         },
         {
           "id": "battery",
-          "enabled": true
+          "enabled": true,
+          "batteryDirection": "vertical"
         },
         {
           "id": "usbManager",
@@ -1604,7 +1605,7 @@
     }
   },
   "frameEnabled": true,
-  "configVersion": 49,
+  "configVersion": 51,
   "notificationDndWhileScreenSharing": false,
   "motionDuration": 0,
   "controlCenterColumns": 8,

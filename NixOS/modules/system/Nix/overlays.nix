@@ -8,7 +8,6 @@ let
 in 
 {
   nixpkgs.overlays = [
-    inputs.millennium.overlays.default
     # inputs.waywallen.overlays.default
     inputs.niri.overlays.niri
 
