@@ -236,6 +236,8 @@ in
             proton-pass
             darkreader
             indie-wiki-buddy
+
+            french-language-pack
             
             protondb-for-steam
             steam-database

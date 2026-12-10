@@ -422,5 +422,9 @@
   },
   "typingSounds": {
     "enabled": true
+  },
+  "dankBitwarden": {
+    "enabled": true,
+    "trigger": "["
   }
 }
