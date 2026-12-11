@@ -1198,33 +1198,6 @@
   ],
   "desktopWidgetInstances": [
     {
-      "id": "dw_1766536827586_2vq4mmpuh",
-      "widgetType": "appShortcut",
-      "name": "Application Shortcut: Lutris",
-      "enabled": true,
-      "config": {
-        "displayPreferences": [
-          {
-            "name": "DP-1",
-            "model": "PLX2283H"
-          },
-          {
-            "name": "eDP-1",
-            "model": "0x07F1"
-          }
-        ],
-        "shortcutApp": "io.github.reakjra.omikuji",
-        "backgroundOpacity": 100,
-        "drawOutlines": false,
-        "drawBorder": true,
-        "followTheme": true,
-        "showOnOverlay": false,
-        "syncPositionAcrossScreens": true,
-        "showOnOverviewOnly": false
-      },
-      "group": "dwg_1768486261606_w0rmhmkpm"
-    },
-    {
       "id": "dw_clock_primary",
       "widgetType": "desktopClock",
       "name": "Desktop Clock",
@@ -1370,96 +1343,6 @@
       }
     },
     {
-      "id": "dw_1766536893596_tvy0enyux",
-      "widgetType": "appShortcut",
-      "name": "Application Shortcut: Zen",
-      "enabled": true,
-      "config": {
-        "displayPreferences": [
-          {
-            "name": "DP-1",
-            "model": "PLX2283H"
-          },
-          {
-            "name": "eDP-1",
-            "model": "0x07F1"
-          }
-        ],
-        "shortcutApp": "zen-beta",
-        "backgroundOpacity": 100,
-        "followTheme": true,
-        "drawOutlines": false,
-        "syncPositionAcrossScreens": true
-      },
-      "group": "dwg_1768486261606_w0rmhmkpm"
-    },
-    {
-      "id": "dw_1766536968316_mgter55a3",
-      "widgetType": "appShortcut",
-      "name": "Application Shortcut: Ghostty",
-      "enabled": true,
-      "config": {
-        "displayPreferences": [
-          {
-            "name": "DP-1",
-            "model": "PLX2283H"
-          },
-          {
-            "name": "eDP-1",
-            "model": "0x07F1"
-          }
-        ],
-        "shortcutApp": "com.mitchellh.ghostty",
-        "backgroundOpacity": 100,
-        "followTheme": true,
-        "syncPositionAcrossScreens": true
-      },
-      "group": "dwg_1768486261606_w0rmhmkpm"
-    },
-    {
-      "id": "dw_1766537033256_0zmk3wdt2",
-      "widgetType": "appShortcut",
-      "name": "Application Shortcut: Steam",
-      "enabled": true,
-      "config": {
-        "displayPreferences": [
-          {
-            "name": "DP-1",
-            "model": "PLX2283H"
-          },
-          {
-            "name": "eDP-1",
-            "model": "0x07F1"
-          }
-        ],
-        "shortcutApp": "steam",
-        "followTheme": true,
-        "backgroundOpacity": 100,
-        "syncPositionAcrossScreens": true,
-        "drawOutlines": false
-      },
-      "group": "dwg_1768486261606_w0rmhmkpm"
-    },
-    {
-      "id": "dw_1778791772676_tzw0yyamz",
-      "widgetType": "dankAudioVisualizer",
-      "name": "Dank Audio Visualizer",
-      "enabled": true,
-      "config": {
-        "displayPreferences": [
-          {
-            "name": "DP-1",
-            "model": "PLX2283H"
-          },
-          {
-            "name": "eDP-1",
-            "model": "0x07F1"
-          }
-        ],
-        "syncPositionAcrossScreens": true
-      }
-    },
-    {
       "id": "dw_1780742753927_wwl469qzo",
       "widgetType": "systemMonitor",
       "name": "System Monitor GO",
@@ -1550,7 +1433,8 @@
         "showOnOverlay": false,
         "showOnOverview": false,
         "showOnOverviewOnly": false,
-        "clickThrough": false
+        "clickThrough": false,
+        "syncPositionAcrossScreens": true
       },
       "group": "dwg_1769526213643_u8gd7uarl"
     },

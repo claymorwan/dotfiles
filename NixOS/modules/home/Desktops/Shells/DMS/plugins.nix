@@ -41,13 +41,6 @@ in
       mpvpaper
       ffmpeg-headless
     ]) else [])
-  ++ (if dms-plugins.dms-quick-capture.enable then (with pkgs; [
-      file
-      imagemagick
-      img2pdf
-      tesseract
-      zbar
-    ]) else [])
     ++ (if dms-plugins.screenCaptureToolbar.enable then (with pkgs; [
       slurp
       grim
@@ -93,6 +86,7 @@ in
     dank-material-shell = {
       plugins = {
         dankBitwarden.enable = true;
+        dankKDEConnect.enable = true;
         # linuxWallpaperEngine.enable = true;
         webSearch.enable = true;
         calculator.enable = true;
@@ -100,66 +94,24 @@ in
         dockerManager.enable = true;
         dankPomodoroTimer.enable = true;
         dankDesktopWeather.enable = true;
-        # alarmClock.enable = true;
-        # appShortcut.enable = true;
-        # mediaPlayer.enable = true;
-        # desktopCommand.enable = true;
         mediaFrame.enable = true;
-        # dankGifSearch.enable = true;
         dankHyprlandWindows.enable = osConfig.programs.hyprland.enable;
-        # polyglot.enable = true;
-        # commandRunner.enable = true;
         developerUtilities.enable = true;
-        # dankNotepadModule.enable = true;
-        # musicLyrics.enable = true;
         dankAudioVisualizer.enable = true;
-        # screenRecorder.enable = true;
         usbManager.enable = true;
         easyEffects.enable = config.services.easyeffects.enable;
         discordVoice.enable = true;
-        # dmsScreenshot.enable = true;
-        # clipboardPlus.enable = true;
-        # mpvpaperWallpaper.enable = true;
-        # timer.enable = true;
-        # mediaControlPlus.enable = true;
-        # nixPackageRunner.enable = true;
-        # quickCapture.enable = true;
-        # githubHeatmapRevive.enable = true;    
         desktopWidgetToggle.enable = true;
         dropdownMenu.enable = true;
-        # mediaDownloader.enable = true;
         screenCaptureToolbar.enable = true;
         materialPlayer.enable = true;
-        # nothingClock.enable = true;
         batteryOSD.enable = lib.mkIf (host == "nixos-laptop") true;
-        # typingSounds.enable = true;
 
         dms-common = {
           enable = true;
           src = inputs.dms-common;
         };
 
-        dms-wallpaper-engine = {
-          enable = true;
-          src = plugin-packages.linuxWallpaperEngine;
-        };
-
-        dms-quick-capture = {
-          enable = true;
-          src = plugin-packages.quickCapture;
-        };
-        
-        dankPinentry = {
-          # enable = true;
-          src = lib.mkForce inputs.dms-plugin-dankPinentry.packages.${system}.dms-plugin;
-        };
-        
-        # KDE Connect
-        phoneConnect = {
-          enable = osConfig.programs.kdeconnect.enable;
-          src = plugin-packages.dankKDEConnect;
-        };
-        
         liveChartSchedule = { 
           # enable = true;
           src = let
