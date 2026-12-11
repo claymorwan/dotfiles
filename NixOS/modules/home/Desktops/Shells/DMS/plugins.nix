@@ -87,6 +87,7 @@ in
       plugins = {
         dankBitwarden.enable = true;
         dankKDEConnect.enable = true;
+        quickCapture.enable = true;
         # linuxWallpaperEngine.enable = true;
         webSearch.enable = true;
         calculator.enable = true;
