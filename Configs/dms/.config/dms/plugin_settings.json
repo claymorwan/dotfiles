@@ -426,5 +426,11 @@
   "dankBitwarden": {
     "enabled": true,
     "trigger": "["
+  },
+  "shelf": {
+    "enabled": true,
+    "settingsPage": "",
+    "cloudShare": false,
+    "imageFormat": "png"
   }
 }

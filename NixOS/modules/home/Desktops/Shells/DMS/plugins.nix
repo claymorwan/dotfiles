@@ -4,7 +4,7 @@ let
   dms-plugins = config.programs.dank-material-shell.plugins;
   system = pkgs.stdenv.hostPlatform.system;
   plugin-packages = inputs.dms-plugin-registry.packages.${system};
-  inherit (lib) mkIf;
+  inherit (lib) mkIf optionals;
 in 
 {
 
@@ -22,7 +22,7 @@ in
     (mkIf dms-plugins.timer.enable libnotify)
     (mkIf dms-plugins.dankBitwarden.enable rbw)
   ]
-  ++ (if dms-plugins.usbManager.enable then (with pkgs; [
+  ++ optionals dms-plugins.usbManager.enable (with pkgs; [
       udisks
       bash
       util-linux
@@ -31,25 +31,30 @@ in
       e2fsprogs
       exfatprogs
       polkit
-    ]) else [])
-
-  ++ (if dms-plugins.liveChartSchedule.enable then (with pkgs; [
+    ])
+  ++ optionals dms-plugins.liveChartSchedule.enable (with pkgs; [
       python3
       qt6.qt5compat
-    ]) else [])
-  ++ (if dms-plugins.mpvpaperWallpaper.enable then (with pkgs; [
+    ])
+  ++ optionals dms-plugins.mpvpaperWallpaper.enable (with pkgs; [
       mpvpaper
       ffmpeg-headless
-    ]) else [])
-    ++ (if dms-plugins.screenCaptureToolbar.enable then (with pkgs; [
+    ])
+    ++ optionals dms-plugins.screenCaptureToolbar.enable (with pkgs; [
       slurp
       grim
       jq
-    ]) else [])
-    ++ (if dms-plugins.materialPlayer.enable then (with pkgs; [
+    ])
+    ++ optionals dms-plugins.materialPlayer.enable (with pkgs; [
       python3
       cava
-    ]) else [])
+    ])
+    ++ optionals dms-plugins.shelf.enable (with pkgs; [
+      _7zz
+      python3
+      udisks
+      xdg-utils
+    ])
   ;
 
   programs = {
@@ -85,6 +90,7 @@ in
 
     dank-material-shell = {
       plugins = {
+        shelf.enable = true;
         dankBitwarden.enable = true;
         dankKDEConnect.enable = true;
         quickCapture.enable = true;
