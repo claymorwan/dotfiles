@@ -128,10 +128,10 @@
       # inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    vertd = {
-      url = "github:VERT-sh/vertd";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    # vertd = {
+    #   url = "github:VERT-sh/vertd";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     
     prefixer = {
       url = "github:wojtmic/prefixer";
@@ -202,6 +202,11 @@
     # Source codes inputs    
     millennium-material-theme-src = {
       url = "github:kuska1/Material-Theme";
+      flake = false;
+    };
+
+    modern-minimal-ui-sounds = {
+      url = "github:cadecomposer/modern-minimal-ui-sounds";
       flake = false;
     };
     

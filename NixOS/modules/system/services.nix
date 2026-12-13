@@ -3,7 +3,7 @@
 {
   imports = [
     inputs.omnisearch.nixosModules.default
-    inputs.vertd.nixosModules.default
+    # inputs.vertd.nixosModules.default
   ];
 
   services = {

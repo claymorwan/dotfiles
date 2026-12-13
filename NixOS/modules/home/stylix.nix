@@ -12,6 +12,7 @@
   ];
   
   home.pointerCursor.enable = true;
+  xdg.dataFile."sounds/modern-minimal-ui-sounds".source = inputs.modern-minimal-ui-sounds;
 
   stylix = {
     enable = true;
