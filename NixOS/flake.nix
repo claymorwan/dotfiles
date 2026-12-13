@@ -83,6 +83,11 @@
         nixpkgs.follows = "nixpkgs";
       };
     };
+
+    # helium = {
+    #   url = "github:schembriaiden/helium-browser-nix-flake";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     
     nixcord = {
       url = "github:4evy/nixcord"; # /af9ba18a522f33edb95b263e878752d9e7590922";

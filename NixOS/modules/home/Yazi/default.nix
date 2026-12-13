@@ -30,17 +30,20 @@ in
     ];
 
     plugins = {
-      toggle-pane = pkgs.yaziPlugins.toggle-pane;
-      lazygit = pkgs.yaziPlugins.lazygit;
-      full-border = pkgs.yaziPlugins.full-border;
-      git = pkgs.yaziPlugins.git;
-      chmod = pkgs.yaziPlugins.chmod;
-      mount = pkgs.yaziPlugins.mount;
-      starship = pkgs.yaziPlugins.starship;
-      compress = pkgs.yaziPlugins.compress;
-      wl-clipboard = pkgs.yaziPlugins.wl-clipboard;
-      ouch = pkgs.yaziPlugins.ouch;
-      glow = pkgs.yaziPlugins.glow;
+      inherit (pkgs.yaziPlugins)
+      toggle-pane
+      lazygit
+      full-border
+      git
+      chmod
+      mount
+      starship
+      compress
+      wl-clipboard
+      ouch
+      glow
+      ;
+      
       lutris = "${claymorwan-plugin}/lutris.yazi";
       shell = "${claymorwan-plugin}/shell.yazi";
       krita-preview = pkgs.fetchFromGitHub {

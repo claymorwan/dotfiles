@@ -1498,5 +1498,10 @@
     "all"
   ],
   "frameLauncherArcExtender": false,
-  "displayNameMode": "model"
+  "displayNameMode": "model",
+  "osdWorkspaceEnabled": false,
+  "osdKeyboardLayoutEnabled": true,
+  "osdDoNotDisturbEnabled": true,
+  "soundLogin": true,
+  "soundsEnabled": true
 }
