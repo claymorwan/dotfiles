@@ -1,7 +1,13 @@
-{ inputs, pkgs, host, ... }:
+{ inputs, pkgs, config, host, ... }:
 
 let
   system = pkgs.stdenv.hostPlatform.system;
+  ctp-libreoffice = pkgs.fetchFromGitHub {
+    owner = "catppuccin";
+    repo = "libreoffice";
+    rev = "ffcbb74525eb2837b214cd5a3f2570eb7b1f3dc0";
+    hash = "sha256-NAQJPIbJVUZFkFfdyywv1A38N06gwdLd5Uge6eqPPJM=";
+  };
 in
 {
   imports = [
@@ -23,7 +29,14 @@ in
       autostart = host == "nixos";
     };
 
-    onlyoffice.enable = true;
+    libreoffice = {
+      enable = true;
+      settings = {
+        
+      };
+    };
+
+    # onlyoffice.enable = true;
     btop.enable = true;
   };
 
@@ -74,8 +87,7 @@ in
     gpu-screen-recorder-ui
     gpu-screen-recorder-gtk
     handbrake
-    # inputs.kopuz.packages.${system}.default
-    kopuz
+    inputs.kopuz.packages.${system}.default
     # nur.repos.forkprince.fluxer-canary-bin
     pwvucontrol
     loupe
@@ -84,4 +96,14 @@ in
     # kdePackages.gwenview
     kdePackages.ksshaskpass
   ];
+
+  xdg.configFile = let
+    libreoffice-ctp-name = "catppuccin-${config.catppuccin.flavor}-${config.catppuccin.accent}.soc";
+  in
+  {
+    "libreoffice/4/user/config/${libreoffice-ctp-name}"= {
+      inherit (config.programs.libreoffice) enable;
+      source = "${ctp-libreoffice}/themes/${config.catppuccin.flavor}/${config.catppuccin.accent}/${libreoffice-ctp-name}";
+    };
+  };
 }

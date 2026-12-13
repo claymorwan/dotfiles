@@ -119,7 +119,7 @@
     };
     
     kopuz = {
-      url = "github:temidaradev/kopuz"; # ?tag=latest";
+      url = "github:Kopuz-org/kopuz/v1.2.1";
       # inputs.nixpkgs.follows = "nixpkgs";
     };
     

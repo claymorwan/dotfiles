@@ -16,11 +16,12 @@ in
     
     window-rules = [
       {
+        inherit background-effect;
         clip-to-geometry = true;
         draw-border-with-background = false;
         open-maximized-to-edges = false;
         opacity = 0.95;
-        inherit background-effect;
+        on-xdg-activate = "focus";
         
         popups = {
           inherit background-effect;
@@ -35,6 +36,7 @@ in
           top-right = radius;
         };
       }
+
       # Float
       {
         matches = [ 

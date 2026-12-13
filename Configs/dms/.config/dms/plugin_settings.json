@@ -425,7 +425,8 @@
   },
   "dankBitwarden": {
     "enabled": true,
-    "trigger": "["
+    "trigger": "[",
+    "loginAction": "copy:password"
   },
   "shelf": {
     "enabled": true,
