@@ -43,6 +43,12 @@
 
     jupyterhub = {
       enable = true;
+      jupyterhubEnv = pkgs.python3.withPackages (p: with p; [
+        jupyterhub
+        jupyterhub-systemdspawner
+        numpy
+      ]);
+
       jupyterlabEnv = pkgs.python3.withPackages (p: with p; [
         jupyterhub
         jupyterlab
