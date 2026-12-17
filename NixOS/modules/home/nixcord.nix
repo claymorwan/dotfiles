@@ -15,7 +15,17 @@
   programs.nixcord = {
     enable = true;
     discord = {
-      enable = false;
+      electron = {
+        enable = false;
+        commandLineArgs = [
+          "--start-minimized"
+          # "--ozone-platform=wayland"
+          # "--enable-features=VaapiVideoDecoder,MiddleClickAutoscroll"
+          # "--enable-blink-features=VaapiVideoDecoder,MiddleClickAutoscroll"
+          "--enable-blink-features=MiddleClickAutoscroll"
+        ];
+      };
+      
       vencord.enable = false;
       equicord.enable = false;
       # branches = [
@@ -28,13 +38,6 @@
         # sunbird.enable = true;
       };
 
-      commandLineArgs = [
-        "--start-minimized"
-        # "--ozone-platform=wayland"
-        # "--enable-features=VaapiVideoDecoder,MiddleClickAutoscroll"
-        # "--enable-blink-features=VaapiVideoDecoder,MiddleClickAutoscroll"
-        "--enable-blink-features=MiddleClickAutoscroll"
-      ];
     };
 
     equibop = {
