@@ -18,13 +18,6 @@
       # jack.enable = true;
     };
 
-    # cloudflared = {
-    #   enable = true;
-    #   tunnels = {
-    #     };
-    #   };
-    # };
-
     qbittorrent = {
       enable = host == "nixos";
       extraArgs = [ "--confirm-legal-notice" ];

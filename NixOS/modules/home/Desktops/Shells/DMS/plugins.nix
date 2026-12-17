@@ -114,10 +114,10 @@ in
         materialPlayer.enable = true;
         batteryOSD.enable = lib.mkIf (host == "nixos-laptop") true;
 
-        dms-common = {
-          enable = true;
-          src = inputs.dms-common;
-        };
+        # dms-common = {
+        #   enable = true;
+        #   src = inputs.dms-common;
+        # };
 
         liveChartSchedule = { 
           # enable = true;

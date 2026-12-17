@@ -192,10 +192,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };    
     
-    dms-common = {
-      url = "github:hthienloc/dms-common";
-      flake = false;
-    };
+    # dms-common = {
+    #   url = "github:hthienloc/dms-common";
+    #   flake = false;
+    # };
 
     veshell.url = "github:free-explorers/veshell/latest-release";
 

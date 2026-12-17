@@ -40,11 +40,11 @@
     "reduceMotion": false,
     "reminderPersist": true,
     "remindersEnabled": true,
+    "settingsWindow": "window",
     "showTasks": true,
     "showTrayIcon": true,
     "showWeekNumbers": false,
     "sidebarCollapsed": false,
-    "sidebarWidth": 240,
     "snoozeMinutes": 5,
     "springBounce": 1,
     "syncIntervalMinutes": 30,
@@ -54,5 +54,6 @@
     "uiScale": 1,
     "use24HourClock": true,
     "weekEventTitleLines": 1,
+    "windowLayout": "integrated",
     "windowTitleBars": true
 }

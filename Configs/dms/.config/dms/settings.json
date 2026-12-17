@@ -1489,7 +1489,7 @@
     }
   },
   "frameEnabled": true,
-  "configVersion": 51,
+  "configVersion": 52,
   "notificationDndWhileScreenSharing": false,
   "motionDuration": 0,
   "controlCenterColumns": 8,
@@ -1503,5 +1503,8 @@
   "osdKeyboardLayoutEnabled": true,
   "osdDoNotDisturbEnabled": true,
   "soundLogin": true,
-  "soundsEnabled": true
+  "soundsEnabled": true,
+  "screenshotAnnotate": true,
+  "screenshotNotify": true,
+  "screenshotClipboardFile": true
 }
