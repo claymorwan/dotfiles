@@ -14,6 +14,7 @@
     userSettings = {
       cli_default_open_behavior = "existing_window";
       helix_mode = true;
+      vim.use_system_clipboard = "never";
       project_panel = {
         dock = "left";
       };
