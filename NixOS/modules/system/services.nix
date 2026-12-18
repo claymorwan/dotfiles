@@ -2,7 +2,6 @@
 
 {
   imports = [
-    inputs.omnisearch.nixosModules.default
     # inputs.vertd.nixosModules.default
   ];
 
@@ -55,7 +54,6 @@
 
     libinput.enable = true;
     power-profiles-daemon.enable = true;
-    omnisearch.enable = true;
     # desktopManager.plasma6.enable = true;
     # vertd.enable = true;
     printing.enable = true;

@@ -121,7 +121,7 @@ in
 
         search = {
           force = true;
-          default = "startpage";
+          default = "omnisearch";
           engines = {
             startpage = {
               name = "Startpage";
@@ -129,13 +129,12 @@ in
               urls = [{ template = "https://www.startpage.com/sp/search?q={searchTerms}"; }];
             };
 
-            omnisearch = lib.mkIf osConfig.services.omnisearch.enable {
+            omnisearch = {
               name = "OmniSearch";
-              icon = "${inputs.omnisearch}/static/favicon.ico";
               definedAliases = [ "@om" ];
               urls = [
                 {
-                  template = "${osConfig.services.omnisearch.settings.server.domain}/search?q={searchTerms}";
+                  template = "https://omnisearch.deadf.org/search?q={searchTerms}";
                   params = [
                     {
                       name = "query";
