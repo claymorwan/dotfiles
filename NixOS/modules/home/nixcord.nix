@@ -17,6 +17,7 @@
     discord = {
       electron = {
         enable = false;
+        clientMod = null;
         commandLineArgs = [
           "--start-minimized"
           # "--ozone-platform=wayland"
@@ -25,9 +26,7 @@
           "--enable-blink-features=MiddleClickAutoscroll"
         ];
       };
-      
-      vencord.enable = false;
-      equicord.enable = false;
+
       # branches = [
       #   "canary"
       #   # "development"
