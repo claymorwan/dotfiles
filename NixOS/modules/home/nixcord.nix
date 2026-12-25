@@ -27,7 +27,6 @@
         ];
       };
 
-      equicord.enable = false;
       phoenix = {
         enable = true;
         # sunbird.enable = true;

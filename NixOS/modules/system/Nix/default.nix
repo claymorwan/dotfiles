@@ -81,8 +81,8 @@ in
     nurl
     update-nix-fetchgit
     nixpkgs-review
-    nix-output-monitor
-    # inputs.nix-output-monitor.packages.${system}.default
+    rom
+    # nix-output-monitor
     # inputs.nix-options-doc.packages.${system}.default
     expect
     nix-update

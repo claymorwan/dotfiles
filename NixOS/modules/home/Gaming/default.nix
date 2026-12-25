@@ -17,6 +17,7 @@ in
     # nur.repos.forkprince.twintaillauncher
     # inputs.nurpkgs.packages.${system}.twintaillauncher
     nur.repos.claymorwan.twintaillauncher
+    nur.repos.claymorwan.solarlauncher
     prismlauncher
     protonplus
     gale

@@ -78,7 +78,9 @@ in
 
         "3910680" = winGameOptions "INARI: TheSeven Daughters";
 
-        "700330" = winGameOptions "SCP: Secret Laboratory";
+        "700330" = recursiveUpdate (winGameOptions "SCP: Secret Laboratory") {
+          betaBranch = "publicbeta";
+        };
 
         "4002270" = gameOptions "FrontWars";
 
