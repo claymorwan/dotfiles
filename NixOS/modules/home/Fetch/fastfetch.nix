@@ -1,5 +1,6 @@
 {
   programs.fastfetch = {
+    enable = true;
     settings = {
       display = {
         separator = " ";

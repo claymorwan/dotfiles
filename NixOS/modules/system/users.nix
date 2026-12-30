@@ -28,7 +28,7 @@
       ];
 
       home = {
-        username = "${username}";
+        username = username;
         homeDirectory = "/home/${username}";
         stateVersion = "25.05";
       };
@@ -40,7 +40,7 @@
     users = {
       ${username} = {
         isNormalUser = true;
-        description = "${username}";
+        description = username;
         extraGroups = [
           "docker"
           "networkmanager"
@@ -53,6 +53,5 @@
     };
   };
 
-  nix.settings.trusted-users = [ "@wheel" ];
   services.accounts-daemon.enable = true;
 }

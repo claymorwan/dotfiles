@@ -8,7 +8,6 @@ let
 in 
 {
   nixpkgs.overlays = [
-    # inputs.waywallen.overlays.default
     inputs.niri.overlays.niri
 
     (final: prev: {
@@ -19,30 +18,15 @@ in
         patches = [ "${patchDir}/0001-style-stdin-remove-extra-text-from-stdin.patch" ];
       });
 
-      lutris-unwrapped = prev.lutris-unwrapped.overrideAttrs (finalAttrs: {
-        version = "0.5.22-0-unstable-2026-04-20";
-
-        src = pkgs.fetchFromGitHub {
-          owner = "lutris";
-          repo = "lutris";
-          rev = "5aa61a238ef99108f524563ff451fa2c3095094d";
-          hash = "sha256-0tOKh7vGKwpLTx8q07ITyOHuwJveKxLC2VIfNOWOITE=";
-        };
-      });
-
       yazi = prev.yazi.override {_7zz = pkgs._7zz-rar; };
 
       # Local packages
-      fluxer = (mkLocalPkg "fluxer").override { inherit (inputs) fluxer-src; };
-      fluxer-canary = mkLocalPkg "fluxer-canary";
       shijima-qt-bin = mkLocalPkg "shijima-qt-bin";
-      wl_shimeji = mkLocalPkg "wl_shimeji";
       wallpaperengine-gui = mkLocalPkg "wallpaperengine-gui";
       git-fish = mkLocalPkg "git-fish";
 
       mouse-cursor = (mkLocalPkg "cursors").override { cursorName = config.globVars.mouseCursor.name; };
 
-      neuwaita = mkLocalPkg "neuwaita";
       catppuccin-kde = mkLocalPkg "catppuccin-kde";
 
       ## Fonts

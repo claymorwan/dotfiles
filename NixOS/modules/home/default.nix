@@ -5,7 +5,7 @@
     ./catppuccin.nix
     ./Editors
     ./env.nix
-    ./fetchs
+    ./Fetch
     ./git.nix
     ./Packages
     ./Shells
@@ -25,11 +25,9 @@
     ./obs-studio.nix
     ./Options
     ./services.nix
-    ./spotify.nix
+    # ./spotify.nix
     ./stylix.nix
     # ./Theming
-    ./thunderbird.nix
-    # ./uwsm.nix
     ./XDG
   ]);
 }

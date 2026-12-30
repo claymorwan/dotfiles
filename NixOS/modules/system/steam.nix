@@ -25,19 +25,8 @@ in
       ];
     };
 
-  gamescope = {
-    enable = true;
-
-    # capSysNice = true;
-    # args = [
-    #   "--rt"
-    #   "--expose-wayland"
-    # ];
-  };
-
-    gamemode = {
-      enable = true;
-    };
+    gamescope.enable = true;
+    gamemode.enable = true;
   };
 
   hardware.steam-hardware.enable = true;

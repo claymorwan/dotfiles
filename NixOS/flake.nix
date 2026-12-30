@@ -16,10 +16,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    # nurpkgs = {
-    #   url = "github:claymorwan/nurpkgs";
-    #   # url = "/mnt/media/Programmation/Nix/nurpkgs";
-    # };
+    nurpkgs = {
+      url = "github:claymorwan/nurpkgs";
+      # url = "/mnt/media/Programmation/Nix/nurpkgs";
+    };
     
     nixos-avf = {
       url = "github:nix-community/nixos-avf";
@@ -27,16 +27,6 @@
     };
     
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
-    
-    # nix-output-monitor = {
-    #   url = "github:maralorn/nix-output-monitor";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
-    
-    # nix-options-doc = {
-    #   url = "github:Thunderbottom/nix-options-doc";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
     
     archix = {
       url = "github:SamLukeYes/archix";
@@ -84,11 +74,6 @@
       };
     };
 
-    # helium = {
-    #   url = "github:schembriaiden/helium-browser-nix-flake";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
-    
     nixcord = {
       url = "github:4evy/nixcord"; # /af9ba18a522f33edb95b263e878752d9e7590922";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -104,15 +89,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    omnisearch = {
-      url = "github:indium114/omnisearch-flake";
-      inputs = {
-        nixpkgs.follows = "nixpkgs";
-        # omnisearch-src.follows = "omnisearch-src";
-        # beaker-src.follows = "beaker-src";
-      };
-    };
-    
     nu-scripts = {
       url = "github:nushell/nu_scripts";
       flake = false;
@@ -123,16 +99,8 @@
       # inputs.nixpkgs.follows = "nixpkgs";
     };
     
-    omikuji = {
-      url = "github:omikuji-launcher/omikuji";
-      # inputs.nixpkgs.follows = "nixpkgs";
-    };
-    
-    # vertd = {
-    #   url = "github:VERT-sh/vertd";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
-    
+    omikuji.url = "github:omikuji-launcher/omikuji";
+
     prefixer = {
       url = "github:wojtmic/prefixer";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -192,13 +160,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };    
     
-    # dms-common = {
-    #   url = "github:hthienloc/dms-common";
-    #   flake = false;
-    # };
-
-    veshell.url = "github:free-explorers/veshell/latest-release";
-
     # Source codes inputs    
     millennium-material-theme-src = {
       url = "github:kuska1/Material-Theme";

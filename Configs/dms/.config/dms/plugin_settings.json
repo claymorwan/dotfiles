@@ -322,7 +322,16 @@
   },
   "quickCapture": {
     "enabled": true,
-    "enableWatermark": false
+    "enableWatermark": false,
+    "color_palette_preset": "custom",
+    "toolbar_color_primary": "#CBA6F7",
+    "toolbar_color_0": "#F38BA8",
+    "toolbar_color_1": "#F9E2AF",
+    "toolbar_color_2": "#89DCEB",
+    "toolbar_color_3": "#CBA6F7",
+    "toolbar_color_4": "#313244",
+    "toolbar_color_5": "#CDD6F4",
+    "toolbar_color_6": "#11111B"
   },
   "githubHeatmapRevive": {
     "enabled": true,

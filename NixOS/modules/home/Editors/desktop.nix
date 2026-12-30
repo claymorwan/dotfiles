@@ -1,8 +1,8 @@
-{ inputs, pkgs, ... }:
+{ pkgs, ... }:
 
 {
   imports = [
-    ./jetbrains.nix
+    # ./jetbrains.nix
     ./zed.nix
   ];
 
@@ -11,15 +11,14 @@
     package = pkgs.godot-mono;
     exportTemplates = with pkgs; [
       godotPackages.export-templates-mono-bin
-      godotPackages_4_5.export-templates-bin
     ];
   };
 
   home.packages = with pkgs; [
-    sqlitebrowser
+    # sqlitebrowser
     distrobox
-    boxbuddy
-    unityhub
+    # boxbuddy
+    # unityhub
     # spyder
     # inputs.nurpkgs.packages.${pkgs.stdenv.hostPlatform.system}.utmt-cli
   ];

@@ -32,6 +32,8 @@
   };
 
   home.packages = with pkgs; [
+    nur.repos.claymorwan.umoupen
+    # inputs.nurpkgs.packages.${pkgs.stdenv.hostPlatform.system}.umoupen
     # aseprite
     blockbench
     blender

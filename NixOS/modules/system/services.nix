@@ -1,20 +1,17 @@
-{ inputs, lib, pkgs, host, ... }:
+{ host, ... }:
 
 {
-  imports = [
-    # inputs.vertd.nixosModules.default
-  ];
-
-  services = {
+   services = {
     # Enable sound with pipewire.
     pulseaudio.enable = false;
     pipewire = {
       enable = true;
       wireplumber.enable = true;
-      alsa.enable = true;
-      alsa.support32Bit = true;
       pulse.enable = true;
-      # jack.enable = true;
+      alsa = {
+        enable = true;
+        support32Bit = true;
+      };
     };
 
     qbittorrent = {
@@ -35,18 +32,6 @@
 
     jupyterhub = {
       enable = true;
-      jupyterhubEnv = pkgs.python3.withPackages (p: with p; [
-        jupyterhub
-        jupyterhub-systemdspawner
-        numpy
-      ]);
-
-      jupyterlabEnv = pkgs.python3.withPackages (p: with p; [
-        jupyterhub
-        jupyterlab
-        numpy
-      ]);
-  
       extraConfig = ''
         c.Authenticator.allowed_users = { "claymorwan" }
       '';
@@ -55,7 +40,6 @@
     libinput.enable = true;
     power-profiles-daemon.enable = true;
     # desktopManager.plasma6.enable = true;
-    # vertd.enable = true;
     printing.enable = true;
     joycond.enable = true;
     openssh.enable = true;

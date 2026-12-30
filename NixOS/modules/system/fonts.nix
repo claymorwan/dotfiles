@@ -10,6 +10,9 @@
       noto-fonts-cjk-sans
       corefonts
     ]
-    ++ builtins.filter lib.attrsets.isDerivation (builtins.attrValues pkgs.nerd-fonts);
+    ++ (with pkgs.nerd-fonts; [
+      jetbrains-mono
+      noto
+    ]);
   };
 }

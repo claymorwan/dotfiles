@@ -12,12 +12,10 @@ in
   imports = [
     # inputs.nurpkgs.nixosModules.pvpn
     inputs.nur.repos.claymorwan.nixosModules.pvpn
-    inputs.veshell.nixosModules.default
     # inputs.niri.nixosModules.niri
     ./flatpak.nix
   ];
 
-  nixpkgs.config.allowBroken = true;
   systemd.user.services.niri-flake-polkit.enable = false;
 
   programs = {
@@ -53,7 +51,6 @@ in
 
     appimage.enable = true;
     kdeconnect.enable = true;
-    veshell.enable = true;
     gpu-screen-recorder.enable = true;
     # droidcam.enable = true;
   };
@@ -76,17 +73,9 @@ in
     mesa-demos
     libva-utils
     gdb
-    nuget-to-json
-    usbutils
-    wlr-randr
-    android-tools
-    mesa-demos
-    libva-utils
-    gdb
 
     (python3.withPackages (p: with p; [
     ]))
-    lua
   ]
   ++ gstPackages
   ; 

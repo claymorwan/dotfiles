@@ -37,6 +37,7 @@
     kernelModules = [
       "ntsync"
       "v4l2loopback"
+      "hid_nintendo"
     ];
 
     extraModulePackages = with config.boot.kernelPackages; [
@@ -52,11 +53,4 @@
   };
 
   services.bootvine.enable = true;
-
-  # console = {
-  #   packages = with pkgs; [
-  #     nerd-fonts.jetbrains-mono
-  #   ];
-  #   font = "${pkgs.nerd-fonts.jetbrains-mono}/share/fonts/truetype/NerdFonts/JetBrainsMono/JetBrainsMonoNerdFont-Regular.ttf";
-  # };
 }

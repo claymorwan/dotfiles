@@ -19,10 +19,6 @@
     ./rules.nix
   ];
 
-  home.packages = with pkgs; [
-    gnome-control-center
-  ];
-
   programs = {
     niri = {
       package = osConfig.programs.niri.package;

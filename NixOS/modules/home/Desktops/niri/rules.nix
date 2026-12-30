@@ -11,7 +11,9 @@ in
 {
   programs.niri.settings = {
     workspaces = {
-      "chat" = {};
+      "chat" = {
+        open-on-output = "DP-3";
+      };
     };
     
     window-rules = [

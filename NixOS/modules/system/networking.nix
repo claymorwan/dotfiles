@@ -6,20 +6,14 @@
   ];
 
   networking = {
-    hostName = "${host}";
+    hostName = host;
     networkmanager.enable = true;
-
-    nftables = {
-      enable = true;
-    };
+    nftables.enable = true;
   };
 
   services.firewalld = {
     enable = true;
-    package = pkgs.firewalld;
-
     services = {
-      
       kdeconnect = {
         short = "KDE Connect";
         ports = [
@@ -50,16 +44,6 @@
           {
             port = 53317;
             protocol = "udp";
-          }
-        ];
-      };
-
-      packet = {
-        short = "Packet";
-        ports = [
-          {
-            port = 9300;
-            protocol = "tcp";
           }
         ];
       };

@@ -42,53 +42,36 @@ in
 
   home.packages = with pkgs; [
     # CLIs
-    ookla-speedtest
-    # speedtest-cli
+    speedtest-cli
     dragon-drop
     scrcpy
     yt-dlp
-    sl
     zenity
-    pipes
-    cbonsai
     linux-wallpaperengine
-    wev
     inputs.wl_shimeji.packages.${system}.default
     wineWow64Packages.full
     xdelta
     inputs.lncur.packages.${system}.default
 
     # GUI
-    # inputs.discord-phoenix.packages.${system}.default
-    # citrix-workspace
-    rustdesk-flutter
-    remmina
-    veracrypt
-    packet
+    # veracrypt
     localsend
-    catppuccinifier-gui
     gnome-font-viewer
     gnome-disk-utility
-    kooha
     bottles
     obsidian
     qalculate-gtk
-    proton-vpn
     # intiface-central
     polychromatic
-    qbittorrent
-    fragments
     # audacity
-    winboat
-    gradia
+    # winboat
+    # gradia
     shiru
-    shijima-qt-bin
     nicotine-plus
     gpu-screen-recorder-ui
     gpu-screen-recorder-gtk
     handbrake
     inputs.kopuz.packages.${system}.default
-    # nur.repos.forkprince.fluxer-canary-bin
     pwvucontrol
     loupe
 
