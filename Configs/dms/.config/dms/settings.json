@@ -223,6 +223,7 @@
       "spacing": 10,
       "itemSpacing": 4,
       "margin": 0,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 0.95,
       "followInterfaceStyle": true,
@@ -1489,7 +1490,7 @@
     }
   },
   "frameEnabled": true,
-  "configVersion": 52,
+  "configVersion": 55,
   "notificationDndWhileScreenSharing": false,
   "motionDuration": 0,
   "controlCenterColumns": 8,

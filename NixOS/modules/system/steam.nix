@@ -7,7 +7,7 @@ in
   programs = {
     steam = {
       enable = true;
-      # package = pkgs.steamWithMillennium;
+      package = pkgs.steamWithMillennium;
 
       remotePlay.openFirewall = true;
       dedicatedServer.openFirewall = true;

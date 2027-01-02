@@ -1,15 +1,13 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   programs.helix = {
     enable = true;
     defaultEditor = true;
     extraPackages = with pkgs; [
-      # Debugging
-      lldb
-      
       # Nix
-      nil
+      inputs.nib.packages.${pkgs.stdenv.hostPlatform.system}.default
+      # nil
 
       # Python
       ruff
@@ -33,21 +31,8 @@
       # Yaml
       yaml-language-server
 
-      # Rust
-      rust-analyzer
-
       # XML
       lemminx
-
-      # C/C++
-      clang-tools
-
-      # Zig
-      zls
-
-      # Webdev
-      vscode-html-languageserver
-      vscode-css-languageserver
     ];
 
     settings = {
@@ -83,6 +68,11 @@
           ];
         }
         {
+          name = "nix";
+          language-servers = [ "nib" ];
+          auto-format = false;
+        }
+        {
           name = "xml";
           language-servers = [ "lemminx" ];
         }
@@ -92,6 +82,10 @@
         nil.config.autoEvalInputs = true;
         lemminx.command = "lemminx";
         rust-analyzer.config.check.command = "clippy";
+        nib = {
+          command = "nib";
+          args = [ "lsp" ];
+        };
       };
     };
   };

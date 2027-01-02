@@ -6,11 +6,11 @@
 
 stdenvNoCC.mkDerivation rec {
   pname = "extendium";
-  version = "2.0.0-beta-4";
+  version = "2.0.5";
 
   src = fetchzip {
     url = "https://github.com/BossSloth/Extendium/releases/download/v${version}/extendium-${version}.zip";
-    hash = "sha256-izwZ30GKywaJjd0y/POCX0JOdsTdEyNmEdfCxYC53O4=";
+    hash = "sha256-oG9cR3Pn+dwvlTUQBiOiWGtu4+n0Tt7uQi6+wpxv3xc=";
     stripRoot = false;
   };
 

@@ -20,11 +20,16 @@
       url = "github:claymorwan/nurpkgs";
       # url = "/mnt/media/Programmation/Nix/nurpkgs";
     };
-    
-    nixos-avf = {
-      url = "github:nix-community/nixos-avf";
-      inputs.nixpkgs.follows = "nixpkgs";
+
+    nib = {
+      url = "github:manic-systems/nib";
+      inputs.nixpkgs.follows = "nixpkgs";      
     };
+    
+    # nixos-avf = {
+    #   url = "github:nix-community/nixos-avf";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
     

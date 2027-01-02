@@ -12,7 +12,7 @@ in
   ];
 
   home.packages = with pkgs; [
-    inputs.amethyst.packages.${system}.default
+    # inputs.amethyst.packages.${system}.default
     # nur.repos.rogreat.amethyst-mod-manager
     # nur.repos.forkprince.twintaillauncher
     # inputs.nurpkgs.packages.${system}.twintaillauncher
